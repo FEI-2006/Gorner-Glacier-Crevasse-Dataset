@@ -1,13 +1,13 @@
-# Gorner Glacier Crevasse Boundary Dataset
+# Gorner Glacier Crevasse Dataset
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24671735.svg)](https://doi.org/10.5281/zenodo.24671735)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-A multi-year dataset of aerial orthophoto tiles and crevasse-boundary masks for Gorner Glacier (Gornergletscher, Valais, Switzerland), covering the SWISSIMAGE catalog years 2017, 2020 and 2023. It is intended for training and evaluating semantic segmentation models for crevasse mapping on mountain glaciers.
+A multi-year dataset of aerial orthophoto tiles and crevasse masks for Gorner Glacier (Gornergletscher, Valais, Switzerland), covering the SWISSIMAGE catalog years 2017, 2020 and 2023. It is intended for training and evaluating semantic segmentation models for crevasse mapping on mountain glaciers.
 
-![Example tiles with crevasse boundary labels in red](assets/preview.jpg)
+![Example tiles with crevasse labels in red](assets/preview.jpg)
 
-*Example tiles (left) with crevasse boundary labels shown in red (right). Imagery: SWISSIMAGE © swisstopo.*
+*Example tiles (left) with crevasse labels shown in red (right). Imagery: SWISSIMAGE © swisstopo.*
 
 
 ## Download
@@ -19,7 +19,7 @@ Download `Gorner_Crevasse_Dataset_v1.1.zip` (3.18 GB) and extract it into a fold
 ```
 Gorner_Crevasse_Dataset/
 ├── images/        8,696 RGB orthophoto tiles, 512 × 512, 8-bit PNG
-├── labels/        8,696 crevasse-boundary masks, 512 × 512, 8-bit PNG (1 = boundary, 0 = background)
+├── labels/        8,696 crevasse masks, 512 × 512, 8-bit PNG (1 = crevasse, 0 = background)
 ├── metadata.csv   one row per sample
 └── README.md
 ```
@@ -37,7 +37,7 @@ Each image has a label with the same file name. Label values are 0 and 1, so the
 
 - **Imagery:** SWISSIMAGE 10 cm aerial orthophotos (swisstopo), resampled to 0.2 m, CH1903+/LV95 (EPSG:2056). Years are SWISSIMAGE catalog years, not exact acquisition dates.
 - **Area:** ice within the Swiss Glacier Inventory 2023 outline of Gorner Glacier (unit B56-07). Each tile has at least 80% valid glacier ice; pixels outside the glacier are black in the image and 0 in the label.
-- **Labels:** visible crevasse boundaries (edges), not crevasse interiors.
+- **Labels:** visible crevasse edges, not crevasse interiors.
 - **Augmentation:** every tile has a left-right flipped copy (file name suffix `_hflip`).
 
 ## Metadata
@@ -52,7 +52,7 @@ Each image has a label with the same file name. Label values are 0 and 1, so the
 | `flip` | `none` or `hflip` |
 | `split` | `train`, `val` or `test` |
 | `quality_tier` | label quality tier: A (highest), B or C |
-| `label_pixels` | number of boundary pixels in the label |
+| `label_pixels` | number of crevasse pixels in the label |
 | `x_min_lv95`, `y_max_lv95` | upper-left corner of the tile (m, EPSG:2056) |
 | `image`, `label` | relative paths |
 
@@ -98,8 +98,8 @@ If you use this dataset, please cite:
 
 ```bibtex
 @dataset{fei_2026_gorner_crevasse,
-  author    = {Fei, Xiaoyan},
-  title     = {Gorner Glacier Crevasse Boundary Dataset (2017, 2020, 2023)},
+  author    = {Fei, Xiaoyan and Zhu, Qi and Wu, Zherong and Chen, Zuxiang},
+  title     = {Gorner Glacier Crevasse Dataset (2017, 2020, 2023)},
   year      = {2026},
   publisher = {Zenodo},
   version   = {v1.1},

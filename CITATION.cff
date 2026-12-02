@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
-title: "Gorner Glacier Crevasse Boundary Dataset (2017, 2020, 2023)"
+title: "Gorner Glacier Crevasse Dataset (2017, 2020, 2023)"
 version: v1.1
 date-released: 2026-11-30
 doi: 10.5281/zenodo.24671735
@@ -11,6 +11,16 @@ license: CC-BY-4.0
 authors:
   - family-names: Fei
     given-names: Xiaoyan
+    affiliation: "University of Minnesota"
+  - family-names: Zhu
+    given-names: Qi
+    affiliation: "Aerospace Information Research Institute, Chinese Academy of Sciences"
+  - family-names: Wu
+    given-names: Zherong
+    affiliation: "The Chinese University of Hong Kong"
+  - family-names: Chen
+    given-names: Zuxiang
+    affiliation: "International Research Center of Big Data for Sustainable Development Goals"
 keywords:
   - crevasse
   - glacier

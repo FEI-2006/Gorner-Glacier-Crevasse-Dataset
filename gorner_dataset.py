@@ -1,4 +1,4 @@
-"""Minimal loader for the Gorner Glacier Crevasse Boundary Dataset.
+"""Minimal loader for the Gorner Glacier Crevasse Dataset.
 
 Usage:
     from gorner_dataset import GornerCrevasse
